@@ -21,7 +21,7 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install -e ".[dev]" numpy opencv-python-headless imageio-ffmpeg
+          pip install -e ".[dev]" "numpy>=1.26" "opencv-python-headless>=4.9,<5" "imageio-ffmpeg>=0.5"
 
       - name: Run pytest
         run: pytest -v
